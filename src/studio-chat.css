@@ -1,0 +1,30 @@
+#chat-open,#studio-chat{position:absolute;right:14px;top:14px;z-index:6}
+#chat-open{box-shadow:0 2px 8px #27382e22}
+#studio-chat{display:flex;flex-direction:column;width:min(360px,calc(100% - 28px));max-height:calc(100% - 28px);background:#faf9f6;color:#283c3b;border:1px solid #c3cec5;border-radius:10px;box-shadow:0 8px 26px #24362b33;overflow:auto}
+#studio-chat [hidden],#studio-chat[hidden],#chat-open[hidden]{display:none}
+#studio-chat header,.chat-footer{display:flex;align-items:center;gap:6px}
+#studio-chat header,#studio-chat form,#studio-chat details{padding:10px 14px}
+#studio-chat header strong,.chat-footer span{flex:1}
+#studio-chat header,#studio-chat details{border-bottom:1px solid #d7ded8}
+#studio-chat header button,#studio-chat fieldset button{padding:4px 8px;font-size:12px}
+#studio-chat summary{cursor:pointer}
+#studio-chat fieldset{border:0;padding:0;margin:0}
+#studio-chat label{margin:7px 0;font-size:12px}
+#studio-chat input,#studio-chat textarea,#studio-chat select{width:100%;margin-top:3px;border:1px solid #becbc1;border-radius:5px;background:white;color:inherit;font:inherit;padding:6px}
+#studio-chat p{margin:6px 0 0}
+#studio-chat textarea{resize:vertical;max-height:8em}
+.chat-log{min-height:0;overflow:auto;overflow-wrap:anywhere}
+.chat-entry{margin:10px 14px;font-size:13px;white-space:pre-wrap;line-height:1.45}
+.chat-entry strong{display:block;font-size:11px;color:#435d50}
+.chat-entry.activity{color:#476150;margin:4px 14px;font-size:11px}
+.chat-entry.activity strong{display:inline;margin-right:5px}
+#studio-chat form{border-top:1px solid #d7ded8}
+#studio-chat form label{margin:0}
+#studio-chat [data-id=attach]{margin:4px 0;padding:4px 8px;font-size:12px}
+.chat-references{display:flex;flex-wrap:wrap;gap:6px}
+.chat-references span{position:relative;display:inline-flex;align-items:center;font-size:12px}
+.chat-references img{width:64px;height:64px;object-fit:contain;background:white;border:1px solid #becbc1;border-radius:4px}
+#studio-chat .chat-references button{position:absolute;right:0;top:0;width:22px;height:22px;padding:0;background:#fff;color:#283c3b;border:1px solid #becbc1;border-radius:4px}
+.chat-footer{margin-top:5px;font-size:12px}
+.chat-footer button{background:#294b42;color:#fff}
+@media(max-width:700px){#studio-chat{position:fixed;right:8px;top:8px;width:min(360px,calc(100vw - 16px));max-height:calc(100dvh - 16px)}}
